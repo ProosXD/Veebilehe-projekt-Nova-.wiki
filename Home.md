@@ -4,8 +4,8 @@ Meie veebileht kuvaks kõiki 2026. aastal toimuvaid astronoomilisi sündmuseid. 
 
 ## Probleemid?
 
-Praegu pole...
+Praeguse seisuga pole probleeme tekkinud.
 
 ## Käitumisnormid 
 
-Ikka samad, ei leia, et midagi peaks lisama või muutma...
+Pole leidnud, et me peaksime käitumisnormide nimekirja muutma.
