@@ -1,6 +1,6 @@
 ## Millest me teeme veebilehe?
 
-Meie veebileht tutvustab kõiki 2026. aastal toimuvaid astronoomilisi sündmuseid. Lehe ülesehitus lubaks kasutajal vaadata, milliseid sündmusi saab üldse meie tähistaevas vaadelda, mis astronoomilised sündmused ootavad meid ees 2026. aastal ning näha sündmuste kohta täpsustavat infot(näiteks, kas seda on näha ka Eestis). Lisaks sellele, proovime luua veebilehe võimalikult kasutajasõbralikuna ning loetavana kasutajale. \
+Meie veebileht tutvustab kõiki 2026. aastal toimuvaid astronoomilisi sündmuseid. Lehe ülesehitus lubaks kasutajal vaadata, milliseid sündmusi saab üldse meie tähistaevas vaadelda, mis astronoomilised sündmused ootavad meid ees 2026. aastal ning näha sündmuste kohta täpsustavat infot(näiteks, kas seda on näha ka Eestis). Lisaks sellele, proovime luua veebilehe võimalikult kasutajasõbralikuna ning loetavana kasutajale. 
 
 Tiimiliikmed ja meie rollid: \
 Oliver Proos - ... \
