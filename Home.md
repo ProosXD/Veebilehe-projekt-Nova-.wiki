@@ -4,5 +4,5 @@ Meie veebileht tutvustab kõiki 2026. aastal toimuvaid astronoomilisi sündmusei
 
 Tiimiliikmed ja meie rollid: \
 Oliver Proos - Koodi kirjutamine, GitHubi vastutaja \
-Milena Nikišina - ... \
+Milena Nikišina - Koodi kirjutamine, tiimikohtumiste korraldaja \
 Hanna Liisa Karpelin - Koodi kirjutamine, disainilise poole eest vastutaja
